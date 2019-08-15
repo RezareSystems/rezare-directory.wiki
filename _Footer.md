@@ -1,1 +1,0 @@
-Here's the Footer for r-Site
